@@ -1,0 +1,17 @@
+C:\Users\jadab\source\repos\bloodZbank\bloodZbank\obj\Debug\bloodZbank.csproj.AssemblyReference.cache
+C:\Users\jadab\source\repos\bloodZbank\bloodZbank\obj\Debug\bloodZbank.Form1.resources
+C:\Users\jadab\source\repos\bloodZbank\bloodZbank\obj\Debug\bloodZbank.Form3.resources
+C:\Users\jadab\source\repos\bloodZbank\bloodZbank\obj\Debug\bloodZbank.Properties.Resources.resources
+C:\Users\jadab\source\repos\bloodZbank\bloodZbank\obj\Debug\bloodZbank.csproj.GenerateResource.cache
+C:\Users\jadab\source\repos\bloodZbank\bloodZbank\obj\Debug\bloodZbank.csproj.CoreCompileInputs.cache
+C:\Users\jadab\source\repos\bloodZbank\bloodZbank\bin\Debug\bloodZbank.exe.config
+C:\Users\jadab\source\repos\bloodZbank\bloodZbank\bin\Debug\bloodZbank.exe
+C:\Users\jadab\source\repos\bloodZbank\bloodZbank\bin\Debug\bloodZbank.pdb
+C:\Users\jadab\source\repos\bloodZbank\bloodZbank\obj\Debug\bloodZbank.Form2.resources
+C:\Users\jadab\source\repos\bloodZbank\bloodZbank\obj\Debug\bloodZbank.exe
+C:\Users\jadab\source\repos\bloodZbank\bloodZbank\obj\Debug\bloodZbank.pdb
+C:\Users\jadab\source\repos\bloodZbank\bloodZbank\obj\Debug\bloodZbank.Form4.resources
+C:\Users\jadab\source\repos\bloodZbank\bloodZbank\obj\Debug\bloodZbank.Form5.resources
+C:\Users\jadab\source\repos\bloodZbank\bloodZbank\obj\Debug\bloodZbank.Form6.resources
+C:\Users\jadab\source\repos\bloodZbank\bloodZbank\obj\Debug\bloodZbank.Form7.resources
+C:\Users\jadab\source\repos\bloodZbank\bloodZbank\obj\Debug\bloodZbank.Form8.resources
